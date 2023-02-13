@@ -43,4 +43,5 @@ Terminate queste operazioni puoi eseguire il comando `ngrok tcp 6969` dal CMD di
 Quando crei il Client dovrai specificare nell'impostazione Host l'indirizzo corrispondente a `tcp://0.tcp.ngrok.io` e nella Porta i numeri subito affianco `11759`.
 
 ### Port Forwarding
-bbb
+Per operare tramite Port Forwarding avrai bisogno prima di tutto di un indirizzo [IP statico nella tua rete](https://www.aranzulla.it/come-assegnare-ip-statico-25108.html), successivamente dovrai accedere alle impostazioni del tuo Router e [impostare il port forwarding](https://comeaprire.com/blog/2020/10/02/come-impostare-il-port-forwarding/) della porta scelta su DOSrat (es. 6969) TCP in modo che punti all'indirizzo IP del tuo computer.<br/>
+Una volta fatto ciò puoi scegliere se utilizzare il tuo IP pubblico oppure un DNS per associare l'Host del Client alla tua rete, in pratica quando crei il Client nell'impostazione Host puoi specificare il tuo [IP pubblico](https://ipaddress.my/) oppure un DNS che puoi associare tramite servizi come [NO-IP](https://www.noip.com/it-IT).
