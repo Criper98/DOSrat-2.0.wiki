@@ -27,7 +27,7 @@ ATTNZIONE! Utilizzare DOSrat sul computer di una persona senza il suo consenso √
 
 ### Ngrok
 Per operare tramite Ngrok sar√† necessario prima di tutto [scaricarlo](https://ngrok.com/download), [creare un account](https://dashboard.ngrok.com/signup) e [collegare l'account al programma scaricato](https://ngrok.com/docs/getting-started#step-3-connect-your-agent-to-your-ngrok-account).<br/>
-Terminate queste operazioni puoi eseguire il comando `ngrok tcp 6969` sostituendo 6969 con la porta che hai scelto su DOSrat. Dopo pochi secondi dovrebbe apparirti una schermata del genere:
+Terminate queste operazioni puoi eseguire il comando `ngrok tcp 6969` dal CMD di Windows, sostituendo 6969 con la porta che hai scelto su DOSrat. Dopo pochi secondi dovrebbe apparirti una schermata del genere:
 
     Session Status                online
     Account                       inconshreveable (Plan: Free)
