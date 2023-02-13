@@ -26,7 +26,21 @@ Una volta configurate le impostazioni puoi procedere con **Crea Client**, nel gi
 ATTNZIONE! Utilizzare DOSrat sul computer di una persona senza il suo consenso è illegale, l'autore del programma non si assume nessuna responsabilità dell'utilizzo che ne viene fatto. Il progetto è sviluppato per fini educativi.
 
 ### Ngrok
-aaa
+Per operare tramite Ngrok sarà necessario prima di tutto [scaricarlo](https://ngrok.com/download), [creare un account](https://dashboard.ngrok.com/signup) e [collegare l'account al programma scaricato](https://ngrok.com/docs/getting-started#step-3-connect-your-agent-to-your-ngrok-account).<br/>
+Terminate queste operazioni puoi eseguire il comando `ngrok tcp 6969` sostituendo 6969 con la porta che hai scelto su DOSrat. Dopo pochi secondi dovrebbe apparirti una schermata del genere:
+
+    Session Status                online
+    Account                       inconshreveable (Plan: Free)
+    Version                       3.0.0
+    Region                        United States (us)
+    Latency                       78.006541ms
+    Web Interface                 http://127.0.0.1:4040
+    Forwarding                    tcp://0.tcp.ngrok.io:11759 -> http://localhost:6969
+
+    Connections                   ttl     opn     rt1     rt5     p50     p90
+                                  0       0       0.00    0.00    0.00    0.00 
+
+Quando crei il Client dovrai specificare nell'impostazione Host l'indirizzo corrispondente a `tcp://0.tcp.ngrok.io` e nella Porta i numeri subito affianco `11759`.
 
 ### Port Forwarding
 bbb
