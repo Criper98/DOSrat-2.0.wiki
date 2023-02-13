@@ -5,3 +5,5 @@ DOSrat 2.0 è un progetto che nasce come successore del primo [DOSrat](https://g
 Se sei interessato al progetto e vuoi provarlo segui la breve guida su [come scaricarlo ed impostarlo](IT-Install).
 
 Se vuoi sapere la lista di tutte le funzionalità puoi consultare l'[elenco dei comandi](IT-Commands).
+
+Per istruzioni dettagliate sul Client vai alla pagina [Creazione del Client](IT-Build-Client).
