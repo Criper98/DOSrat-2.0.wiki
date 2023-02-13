@@ -3,7 +3,7 @@
 
 La creazione del Client è un passaggio cruciale per permettere a DOSrat di funzionare, ma non preoccuparti, qui troverai una guida dettagliata su come compilare i vari campi nella maniera appropriata.
 
-### Scegli le Impostazioni Adatte a te
+### Scegli le Impostazioni Adatte a Te
 Dal menu principale appena selezioni la creazione del Client ti si porranno davanti una serie di impostazioni, alcune più importanti di altre:
 * **Host**
   * Il settaggio Host è fondamentale per far connettere un Client a DOSrat, questo specifica l'indirizzo IP o DNS che il Client userà per connettersi a DOSrat, se utilizzerai DOSrat nella tua rete locale ti basta inserire l'[indirizzo IP del tuo computer](https://support.microsoft.com/it-it/windows/trovare-l-indirizzo-ip-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9#:~:text=Seleziona%20Start%3E%20Impostazioni%20%3E%20Rete%20%26,indicato%20accanto%20a%20Indirizzo%20IPv4.), se invece vuoi usare il Client su un computer esterno alla tua rete puoi scegliere principalmente tra 2 opzioni: [ngrok](#ngrok) oppure [port forwarding & DNS](#Port-Forwarding).
