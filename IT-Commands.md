@@ -8,10 +8,12 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Forza il Client a scollegarsi e ricollegarsi a DOSrat ma senza riavviarlo.
 * Killclient / Kill
   * Termina il processo del Client.
-* Update
+* Updateclient / Update
   * Aggiorna il Client scegliendo l'eseguibile tra i file locali, il Client si riavvierà con il file scelto.
 * Uninstall
   * Disinstalla il Client dal computer remoto.
+* Restartclient / Restart
+  * Riavvia il Client terminando il processo e riavviandolo.
 
 ### System
 * Getinfo
