@@ -24,6 +24,8 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Spegne il computer remoto.
 * Reboot
   * Riavvia il computer remoto.
+* Reverseshell / Revshell
+  * Lancia comandi sulla shell del PC remoto.
 
 ### Utility
 * Exit / Close
