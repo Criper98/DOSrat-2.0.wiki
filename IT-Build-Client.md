@@ -10,7 +10,7 @@ Dal menu principale appena selezioni la creazione del Client ti si porranno dava
 * **Porta**
   * Anche la Porta è fondamentale per la connessione, se usi la rete locale o il [port forwarding](#Port-Forwarding) devi inserire la stessa porta scelta nelle impostazioni di DOSrat, altrimenti vai alla sezione di [Ngrok](#ngrok) per vedere come compilare questo campo.
 * **Percorso**
-  * Il Percorso indica la posizione in cui il Client si anniderà una volta aperto nel computer remoto, assicurati di scegliere un percorso con diritti di scrittura altrimenti alcune funzioni del Client potrebbero non andare oppure potrebbe fallire l'installazione.
+  * Il Percorso indica la posizione in cui il Client si anniderà una volta aperto nel computer remoto, assicurati di scegliere un percorso con diritti di scrittura altrimenti alcune funzioni del Client potrebbero non funzionare oppure potrebbe fallire l'installazione.
 * **Nome File**
   * Nome File indica semplicemente il nome con cui verrà creato il file del Client da distribuire.
 * **Avvia con Windows**
