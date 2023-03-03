@@ -4,7 +4,7 @@
 DOSrat 2.0 non ha dipendenze di alcun genere, se non quella del sistema operativo, infatti il programma è progettato unicamente per i sistemi Windows ed è compatibile al 100% a partire da Win 10 in su, probabilmente opera anche su Win 7 ma non è stato ancora testato.
 
 L'installazione si riassume quindi in pochi passaggi:
-1. Scarica l'[ultima release](https://github.com/Criper98/DOSrat-2.0/releases/download/latest/DOSrat2.0.zip).
+1. Scarica DOSrat2.0.zip dall'[ultima release](https://github.com/Criper98/DOSrat-2.0/releases/latest).
 2. Estrai il file zip in una cartella con diritti di scrittura (esempio Desktop\DOSrat 2.0).
 3. Esegui DOSrat 2.0.exe e consenti l'accesso alla rete.
 
