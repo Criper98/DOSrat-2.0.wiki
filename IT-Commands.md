@@ -26,7 +26,7 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Riavvia il computer remoto.
 * Reverseshell / Revshell
   * Lancia comandi sulla shell del PC remoto.
-* Fileexplorer / Explorer
+* Filexplorer / Explorer
   * Permette di gestire i file sul PC remoto.
 
 ### Utility
