@@ -28,6 +28,8 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Lancia comandi sulla shell del PC remoto.
 * Filexplorer / Explorer
   * Permette di gestire i file sul PC remoto.
+* BypassUAC
+  * Tenta di bypassare l'UAC e ottenere permessi amministrativi.
 
 ### Utility
 * Exit / Close
