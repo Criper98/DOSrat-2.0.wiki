@@ -28,6 +28,14 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Permette di gestire i file sul PC remoto.
 * BypassUAC
   * Tenta di bypassare l'UAC e ottenere permessi amministrativi.
+* AddAVexclusion
+  * Aggiunge il Client alle esclusioni dell'antivirus (solo se Admin).
+* DisableFirewall
+  * Disabilita il Firewall (solo se Admin).
+
+### Desktop
+* Screenshot
+  * Scarica uno screenshot del desktop.
 
 ### Fun
 * Invertmouse
