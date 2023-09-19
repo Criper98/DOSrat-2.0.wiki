@@ -14,6 +14,8 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Disinstalla il Client dal computer remoto.
 * Restart
   * Riavvia il Client terminando il processo e riavviandolo.
+* Reinstall
+  * Ripete la procedura d'installazione del Client.
 
 ### System
 * Getinfo
@@ -32,6 +34,8 @@ DOSrat 2.0 interagisce con ogni singolo Client tramite l'esecuzione di comandi s
   * Aggiunge il Client alle esclusioni dell'antivirus (solo se Admin).
 * DisableFirewall
   * Disabilita il Firewall (solo se Admin).
+* DisableAV
+  * Disabilita Windows Defender (solo se Admin).
 
 ### Desktop
 * Screenshot
